@@ -15,7 +15,7 @@ console.log(hola.includes('space'));
 //retorno false 
 ```
 
-## Más ejemplos:
+### Más ejemplos:
 
 
 
