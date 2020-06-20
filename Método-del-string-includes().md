@@ -10,6 +10,6 @@ console.log(hola.includes('space'));
 
 
 
-#Referencias
+# Referencias
 https://developer.mozilla.org/es/docs/Web/JavaScript/Referencia/Objetos_globales/String/includes -automatic!
 [MDN](https://developer.mozilla.org/es/docs/Web/JavaScript/Referencia/Objetos_globales/String/includes)
