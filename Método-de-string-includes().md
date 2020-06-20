@@ -16,7 +16,13 @@ console.log(hola.includes('space'));
 ```
 
 #### Más ejemplos:
-
+```javascript
+let info = 'El grupo de la investigación de JavaScript Vieyra y Jean Carlo';
+console.log(info.includes('El grupo')); //retorna true
+console.log(info.includes('Investigacion'));//retorna false
+console.log(info.includes('JavaScript', 1));//retorna false
+console.log(info.includes('Vieyra y Jean Carlo'));//retorna true
+```
 
 
 
