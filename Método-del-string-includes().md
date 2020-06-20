@@ -6,3 +6,10 @@ El metodo includes() es *"case sensitive"* (tiene en cuenta mayúsculas y minús
 ```javascript
 let hola = 'Hello Space';
 console.log(hola.includes('space'));
+
+
+
+
+#Referencias
+https://developer.mozilla.org/es/docs/Web/JavaScript/Referencia/Objetos_globales/String/includes -automatic!
+[MDN](https://developer.mozilla.org/es/docs/Web/JavaScript/Referencia/Objetos_globales/String/includes)
