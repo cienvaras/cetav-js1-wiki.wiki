@@ -11,7 +11,8 @@ El método includes() es *"case sensitive"* (tiene en cuenta mayúsculas y minú
 
 ```javascript
 let hola = 'Hello Space';
-console.log(hola.includes('space')); 
+console.log(hola.includes('space'));
+//retorno false 
 ```
 
 
