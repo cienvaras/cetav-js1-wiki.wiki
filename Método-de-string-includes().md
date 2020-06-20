@@ -1,4 +1,4 @@
-# Includes
+# Includes()
 
 El *método includes()* determina si una cadena de texto está dentro de la otra, la cual retorna `true` o `false` según corresponda.
 ```javascript 
