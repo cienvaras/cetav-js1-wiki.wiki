@@ -6,7 +6,7 @@ El metodo includes() es *"case sensitive"* (tiene en cuenta mayúsculas y minús
 ```javascript
 let hola = 'Hello Space';
 console.log(hola.includes('space'));
-
+```
 
 
 
