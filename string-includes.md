@@ -26,6 +26,3 @@ console.log(info.includes('Vieyra y Jean Carlo'));//retorna true
 
 
 
-## Referencias
-https://developer.mozilla.org/es/docs/Web/JavaScript/Referencia/Objetos_globales/String/includes 
-https://www.w3schools.com/jsref/jsref_includes.asp 
