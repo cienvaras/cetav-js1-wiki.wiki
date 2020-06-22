@@ -14,7 +14,7 @@ Ejemplo:
 ```javascript
 let numero = 5;
 ++numero;
-alert(numero);  // numero = 6
+console.log(numero);  // numero = 6
 ```
 
 El operador de incremento se indica mediante el prefijo ++ en el nombre de la variable. El resultado es que el valor de esa variable se incrementa en una unidad. Por tanto, el anterior ejemplo es equivalente a:
@@ -22,7 +22,7 @@ El operador de incremento se indica mediante el prefijo ++ en el nombre de la va
 ```javascript
 let numero = 5;
 numero = numero + 1;
-alert(numero);  // numero = 6
+console.log(numero);  // numero = 6
 ```
 
 De forma equivalente, el operador decremento (indicado como un prefijo -- en el nombre de la variable) se utiliza para decrementar el valor de la variable:
@@ -30,7 +30,7 @@ De forma equivalente, el operador decremento (indicado como un prefijo -- en el 
 ```javascript
 let numero = 5;
 --numero;
-alert(numero);  // numero = 4
+console.log(numero);  // numero = 4
 ```
 
 El anterior ejemplo es equivalente a:
@@ -38,7 +38,7 @@ El anterior ejemplo es equivalente a:
 ```javascript
 let numero = 5;
 numero = numero - 1;
-alert(numero);  // numero = 4
+console.log(numero);  // numero = 4
 ```
 
 Los operadores de incremento y decremento no solamente se pueden indicar como prefijo del nombre de la variable, sino que también es posible utilizarlos como sufijo. En este caso, su comportamiento es similar pero muy diferente. En el siguiente ejemplo:
@@ -46,7 +46,7 @@ Los operadores de incremento y decremento no solamente se pueden indicar como pr
 ```javascript
 let numero = 5;
 numero++;
-alert(numero);  // numero = 6
+console.log(numero);  // numero = 6
 ```
 
 El resultado de ejecutar el script anterior es el mismo que cuando se utiliza el operador ++numero, por lo que puede parecer que es equivalente indicar el operador ++ delante o detrás del identificador de la variable. Sin embargo, el siguiente ejemplo muestra sus diferencias:
