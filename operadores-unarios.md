@@ -4,8 +4,8 @@ Los operadores unarios que se requieren un unico operador
 Los operadores unarios pueden utilizar dos tipos de notaciones:
 La notación prefijada en la que el operador se sitúa antes del operando.La notación sufijada en la que el operador se sitúa después del operando
 
-1.++ Incremento
-1.-- Decremento
+* ++ Incremento
+* -- Decremento
 
 Estos dos operadores solamente son válidos para las variables numéricas y se utilizan para incrementar o decrementar en una unidad el valor de una variable.
 
