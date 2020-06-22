@@ -4,21 +4,21 @@ Es decir que si tenemos un array podemos buscar la información guardada según 
 Si la información si existe se puede pedir formas:
 La forma de pedirlo es poner la información pedida en el indexOf y este devolverá el puesto en el que se encuentra guardada esa. 
 Como en el siguiente ejemplo: ### 
-``
+```
 let emojis ='Antes de que el mundo se acabe'; 
 
 let usuario = prompt('Antes de que el mundo se acabe, Digite una de las letras de la frase anterior');
 
 console.log(emojis.indexOf(usuario));
-``
+```
 
 También se puede implementar en los array.
 
-``
+```
 let emojis = ['😀','😂','😅','😭']; 
 
 let usuario = prompt('Digite un emoji');
 
 console.log(emojis.indexOf(usuario));
-``
+```
 
