@@ -26,7 +26,7 @@ numero = numero + 1;
 console.log(numero);  // numero = 6
 ```
 
-De forma equivalente, el operador decremento (indicado como un prefijo -- en el nombre de la variable) se utiliza para decrementar el valor de la variable:
+De forma equivalente, el operador decremento (indicado como un prefijo ```--``` en el nombre de la variable) se utiliza para decrementar el valor de la variable:
 
 ```javascript
 let numero = 5;
@@ -50,7 +50,7 @@ numero++;
 console.log(numero);  // numero = 6
 ```
 
-El resultado de ejecutar el script anterior es el mismo que cuando se utiliza el operador ++numero, por lo que puede parecer que es equivalente indicar el operador ++ delante o detrás del identificador de la variable. Sin embargo, el siguiente ejemplo muestra sus diferencias:
+El resultado de ejecutar el script anterior es el mismo que cuando se utiliza el operador ++numero, por lo que puede parecer que es equivalente indicar el operador ```++``` delante o detrás del identificador de la variable. Sin embargo, el siguiente ejemplo muestra sus diferencias:
 
 ```javascript
 let numero1 = 5;
@@ -63,9 +63,9 @@ let numero2 = 2;
 numero3 = ++numero1 + numero2;
 // numero3 = 8, numero1 = 6
 ```
-Si el operador ++ se indica como prefijo del identificador de la variable, su valor se incrementa antes de realizar cualquier otra operación. Si el operador ++ se indica como sufijo del identificador de la variable, su valor se incrementa después de ejecutar la sentencia en la que aparece.
+Si el operador ```++``` se indica como prefijo del identificador de la variable, su valor se incrementa antes de realizar cualquier otra operación. Si el operador ```++``` se indica como sufijo del identificador de la variable, su valor se incrementa después de ejecutar la sentencia en la que aparece.
 
-Por tanto, en la instrucción ```numero3 = numero1++ + numero2;```, el valor de 'numero1' se incrementa después de realizar la operación (primero se suma y numero3 vale 7, después se incrementa el valor de numero1 y vale 6). Sin embargo, en la instrucción 'numero3 = ++numero1 + numero2;', en primer lugar se incrementa el valor de numero1 y después se realiza la suma (primero se incrementa numero1 y vale 6, después se realiza la suma y numero3 vale 8).
+Por tanto, en la instrucción ```numero3 = numero1++ + numero2;```, el valor de ```numero1``` se incrementa después de realizar la operación (primero se suma y ```numero3``` vale ```7```, después se incrementa el valor de ```numero1``` y vale ```6```). Sin embargo, en la instrucción ```numero3 = ++numero1 + numero2;```, en primer lugar se incrementa el valor de ```numero1``` y después se realiza la suma (primero se incrementa ```numero1``` y vale ```6```, después se realiza la suma y ```numero3``` vale ```8```).
 
 ## Referencias
 [Operadores Unarios](https://uniwebsidad.com/libros/javascript/capitulo-3/operadores)
