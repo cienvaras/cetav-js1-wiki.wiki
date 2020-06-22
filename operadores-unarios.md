@@ -18,7 +18,7 @@ let numero = 5;
 console.log(numero);  // numero = 6
 ```
 
-El operador de incremento se indica mediante el prefijo ++ en el nombre de la variable. El resultado es que el valor de esa variable se incrementa en una unidad. Por tanto, el anterior ejemplo es equivalente a:
+El operador de incremento se indica mediante el prefijo ```++``` en el nombre de la variable. El resultado es que el valor de esa variable se incrementa en una unidad. Por tanto, el anterior ejemplo es equivalente a:
 
 ```javascript
 let numero = 5;
@@ -50,7 +50,7 @@ numero++;
 console.log(numero);  // numero = 6
 ```
 
-El resultado de ejecutar el script anterior es el mismo que cuando se utiliza el operador ++numero, por lo que puede parecer que es equivalente indicar el operador ```++``` delante o detrás del identificador de la variable. Sin embargo, el siguiente ejemplo muestra sus diferencias:
+El resultado de ejecutar el script anterior es el mismo que cuando se utiliza el operador ```++numero```, por lo que puede parecer que es equivalente indicar el operador ```++``` delante o detrás del identificador de la variable. Sin embargo, el siguiente ejemplo muestra sus diferencias:
 
 ```javascript
 let numero1 = 5;
