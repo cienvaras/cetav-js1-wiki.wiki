@@ -1,4 +1,4 @@
-# Operadores Unitarios (++) (--)
+# Operadores Unarios (++) (--)
 
 Los operadores unarios que se requieren un unico operador 
 Los operadores unarios pueden utilizar dos tipos de notaciones:
