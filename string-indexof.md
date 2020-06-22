@@ -11,7 +11,9 @@ let usuario = prompt('Antes de que el mundo se acabe, Digite una de las letras d
 
 console.log(emojis.indexOf(usuario));
 ``
+
 También se puede implementar en los array.
+
 ``
 let emojis = ['😀','😂','😅','😭']; 
 
