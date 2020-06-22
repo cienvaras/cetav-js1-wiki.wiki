@@ -3,7 +3,7 @@
 Los operadores unarios son operadores aritméticos que realizan una acción sobre un solo operando. 
 Los operadores unarios pueden utilizar dos tipos de notaciones:
 1. La notación prefijada en la que el operador se sitúa antes del operando.
-1. La notación sufijada en la que el operador se sitúa después del operando
+1. La notación sufijada en la que el operador se sitúa después del operando.
 
 * ++ Incremento
 * -- Decremento
@@ -65,7 +65,7 @@ numero3 = ++numero1 + numero2;
 ```
 Si el operador ++ se indica como prefijo del identificador de la variable, su valor se incrementa antes de realizar cualquier otra operación. Si el operador ++ se indica como sufijo del identificador de la variable, su valor se incrementa después de ejecutar la sentencia en la que aparece.
 
-Por tanto, en la instrucción ' numero3 = numero1++ + numero2;', el valor de 'numero1' se incrementa después de realizar la operación (primero se suma y numero3 vale 7, después se incrementa el valor de numero1 y vale 6). Sin embargo, en la instrucción 'numero3 = ++numero1 + numero2;', en primer lugar se incrementa el valor de numero1 y después se realiza la suma (primero se incrementa numero1 y vale 6, después se realiza la suma y numero3 vale 8).
+Por tanto, en la instrucción ```numero3 = numero1++ + numero2;```, el valor de 'numero1' se incrementa después de realizar la operación (primero se suma y numero3 vale 7, después se incrementa el valor de numero1 y vale 6). Sin embargo, en la instrucción 'numero3 = ++numero1 + numero2;', en primer lugar se incrementa el valor de numero1 y después se realiza la suma (primero se incrementa numero1 y vale 6, después se realiza la suma y numero3 vale 8).
 
 ## Referencias
 [Operadores Unarios](https://uniwebsidad.com/libros/javascript/capitulo-3/operadores)
