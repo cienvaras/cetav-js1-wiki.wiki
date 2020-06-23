@@ -40,7 +40,7 @@ const texto = 'Muy pronto volveremos al CETAV';
 const prueba1 = texto.endsWith('CETAV');
 console.log(prueba)
 ```
-![Endswith](/imagenes/endswith.jpg)
+![](https://ibb.co/xFBGBh5)
 ```
 const texto4 = 'Muy pronto volveremos al CETAV';
 const prueba4 = texto.endsWith('ASDFG');
