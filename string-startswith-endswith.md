@@ -13,7 +13,7 @@ let ejemplo = 'Feliz día';
 const prueba5 = ejemplo.startsWith('Feliz');
 console.log = (prueba5);
 ```
-![Starswith](/imagenes/startswith.jpg)
+![](blob:https://web.whatsapp.com/3f96d1d7-dc85-43e9-be23-a334c493898f)
 ```
 let ejemplo = 'Feliz día';
 const prueba7 = ejemplo.startsWith('triste');
