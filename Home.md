@@ -3,7 +3,7 @@
 ## Operadores
 
 - [Operadores unarios: `++`, `--`](operadores-unarios)
-- [Operadores de asignación: `+=`, `-=`, `*=`, `/=`, `%=`](operadores-asignacion)
+- [Operadores de asignación: `+=`, `-=`, `*=`, `/=`, `%=`](Operadores-Asignacion)
 - [Operador ternario: `?:`](operador-ternario)
 
 ## Estructuras de control
