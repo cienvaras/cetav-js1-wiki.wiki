@@ -19,7 +19,8 @@ let ejemplo = 'Feliz día';
 const prueba7 = ejemplo.startsWith('triste');
 console.log = (prueba7);
 ```
-![Starswith](https://ibb.co/WfjMzWv)
+![Starswith](https://ibb.co/WfjMzWv
+)
 
 # Endswith()
 El endsWith() este método determina si una cadena **termina** con los caracteres de una cadena especificada.
