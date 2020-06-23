@@ -1,5 +1,3 @@
-# Operadores de asignación:
-
 Estos operadores hacen dos operaciones a la vez, dan un nuevo valor a una variable, a la vez que están operando con esa variable, es decir primero operan entre las dos variables, y el resultado se asigna a la primera variable. Esto lo veremos más claro con ejemplos:
 
 ![Imagen Operadores ](https://static.platzi.com/media/user_upload/assignmentOperations-640b146e-d816-4ed8-bed6-23001bf2ba6b.jpg)
@@ -12,11 +10,11 @@ El operador de asignación de suma agrega el valor del operando derecho a la var
 
 ###  Ejemplo:
 
-    ```javascript 
+```javascript 
     let foo = "foo"
-    let  bar = 5 
+    let bar = 5 
     let baz = true 
-    ```
+    
 
     1- Number + Number -> Adición 
        bar += 2 // 7 
@@ -35,6 +33,7 @@ El operador de asignación de suma agrega el valor del operando derecho a la var
 
     6- String + String -> concatenación 
        foo += "bar" // "foobar"
+```
 
 ***
 
@@ -44,11 +43,13 @@ El operador de asignación de sustracción sustrae el valor del operador derecho
 
 ### Ejemplo:
 
-    ``bar = 5 
+```javascript  
+      let bar = 5 
 
-      bar -= 2 // 3 
+       bar -= 2 // 3 
 
-      bar -= "foo" // NaN``
+       bar -= "foo" // NaN`
+```
 
 ***
 
@@ -59,11 +60,14 @@ El operador de asignación de multiplicación multiplica la variable por el valo
 ### Ejemplo:
 
    
-     ``bar = 5
 
-       bar *= 2 // 10 
+```javascript 
+            let bar = 5
 
-       bar *= "foo" // NaN``
+            bar *= 2 // 10 
+
+            bar *= "foo" // NaN
+```
 
 ***
 
@@ -73,10 +77,13 @@ El operador de asignación de división divide la variable por el valor del oper
 
 ### Ejemplo:
 
-     ``bar = 5 
-       bar /= 2 // 2.5 
-       bar /= "foo" // NaN 
-       bar /= 0 // Infinity``
+
+```javascript 
+            let bar = 5 
+            bar /= 2 // 2.5 
+            bar /= "foo" // NaN 
+            bar /= 0 // Infinity
+```
 
 ***
 
@@ -85,29 +92,35 @@ El operador de asignación de resto divide la variable por el valor del operador
 
 ### Ejemplo:
 
-     ``// bar = 5 
-          bar %= 2 // 1 
-          bar %= "foo" // NaN 
-          bar %= 0 // NaN``
+
+```javascript
+              let bar = 5 
+              bar %= 2 // 1 
+              bar %= "foo" // NaN 
+              bar %= 0 // NaN
+```
 
 ***
 
 ### Más ejemplos:
 
-             ``num1 += num2;// igual que: num1 = num1+ num2
 
-               texto1 = "hola ";             
-               texto2 = "amigos.";
-               texto1 += texto2;
-               texto1 es ahora "hola amigos."
+```javascript  
+      num1 += num2;// igual que: num1 = num1+ num2
 
-      ●	num1 -= num2;// igual que: num1 = num1 - num2
+      texto1 = "hola ";             
+      texto2 = "amigos.";
+      texto1 += texto2;
+      texto1 es ahora "hola amigos."
 
-      ●	num1 *= num2;// igual que: num1 = num1 * num2
+      num1 -= num2;// igual que: num1 = num1 - num2
 
-      ●	num1 /= num2;// igual que: num1 = num1 / num2
+      num1 *= num2;// igual que: num1 = num1 * num2
 
-      ●	num1 %= num2;// igual que: num1 = num1 % num2``
+      num1 /= num2;// igual que: num1 = num1 / num2
+
+      num1 %= num2;// igual que: num1 = num1 % num2
+```
 
 ***
 
