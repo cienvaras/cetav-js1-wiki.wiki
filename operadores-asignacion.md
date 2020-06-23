@@ -13,9 +13,9 @@ El operador de asignación de suma agrega el valor del operando derecho a la var
 ###  Ejemplo:
 
     ```javascript 
-      let = "foo"
-      bar = 5 
-      baz = true 
+      let foo = "foo"
+      let  bar = 5 
+      let baz = true 
 
     1- Number + Number -> Adición 
        bar += 2 // 7 
