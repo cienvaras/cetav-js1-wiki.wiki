@@ -1,13 +1,13 @@
 # Startswith
-### El startsWith() este método determina si una cadena **comienza** con los caracteres de una cadena especificada.
+El startsWith() este método determina si una cadena **comienza** con los caracteres de una cadena especificada.
 Este método devuelve true si la cadena comienza con los caracteres, y false si no.
 **Nota:** El startsWith()método distingue entre mayúsculas y minúsculas.
 
 # sintaxis
-### string.startsWith(searchvalue, start)
+string.startsWith(searchvalue, start)
 
 # Detalles técnicos
-### Valor de retorno: Un booleano. Devuelve true si la cadena termina con el valor; de lo contrario, devuelve false.
+Valor de retorno: Un booleano. Devuelve true si la cadena termina con el valor; de lo contrario, devuelve false.
 ```
 let ejemplo = 'Feliz día';
 const prueba5 = ejemplo.startsWith('Feliz');
@@ -22,7 +22,7 @@ console.log = (prueba7);
 ![Starswith](/imagenes/startswith2.jpg)
 
 # Endswith()
-### El endsWith() este método determina si una cadena **termina** con los caracteres de una cadena especificada.
+El endsWith() este método determina si una cadena **termina** con los caracteres de una cadena especificada.
 Este método devuelve true si la cadena termina con los caracteres, y false si no.
 **Nota:** El endsWith()método distingue entre mayúsculas y minúsculas.
 
@@ -30,7 +30,7 @@ Este método devuelve true si la cadena termina con los caracteres, y false si n
 string.endsWith(searchvalue, length)
 
 # Detalles técnicos
-### Valor de retorno: Un booleano. Devuelve true si la cadena termina con el valor; de lo contrario, devuelve false.
+Valor de retorno: Un booleano. Devuelve true si la cadena termina con el valor; de lo contrario, devuelve false.
 
 # Ejemplos 
 
