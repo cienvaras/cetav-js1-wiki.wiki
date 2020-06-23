@@ -13,7 +13,7 @@ let ejemplo = 'Feliz día';
 const prueba5 = ejemplo.startsWith('Feliz');
 console.log = (prueba5);
 ```
-![](blob:https://web.whatsapp.com/3f96d1d7-dc85-43e9-be23-a334c493898f)
+![asdf](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.muyinteresante.es%2Fmascotas%2Ffotos%2Flas-15-cosas-mas-extranas-que-hace-tu-gato-tienen-explicacion&psig=AOvVaw1CETUSB6bofsgOlz4703iS&ust=1593019916848000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCICLrNG7mOoCFQAAAAAdAAAAABAD)
 ```
 let ejemplo = 'Feliz día';
 const prueba7 = ejemplo.startsWith('triste');
