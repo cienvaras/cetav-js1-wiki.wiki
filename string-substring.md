@@ -56,4 +56,5 @@ El siguiente ejemplo usa **substring** para mostrar caracteres de la cadena "Moz
 
 
 `print(cualquierCadena.substring(0,7));`
+
 `print(cualquierCadena.substring(0,10));`
