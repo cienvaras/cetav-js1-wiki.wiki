@@ -7,11 +7,28 @@ Por:
 
 El método slice () extrae una sección de una cadena y la devuelve como una nueva cadena, sin modificar la cadena original.
 ``` javascript
+// Ejemplo 1 slice
 let nombres = ['Rita', 'Pedro', 'Miguel', 'Ana', 'Vanesa'];
 let masculinos = nombres.slice(1, 3);
 console.log(musculinos);
 // masculinos contiene ['Pedro','Miguel']
 ```
+[Ejemplo 1 Slice](https://repl.it/@MariaConejoL/Ejemplo-1-Slice)
+
 ## Sintaxis
 ``` javascript
-cadena.slice(inicioTrozo[, finTrozo])
+array.slice(inicio, fin);
+```
+### Parámetros
+#### inicio_cadena
+
+La cadena comienza desde  cero en el cual, empieza la extracción.  Si es negativo, se trata como **longCadena** + **inicio** donde **longCadena** es la longitud de la cadena (por ejemplo, si **inicio** es **-3** se trata como **longCadena - 3**)
+
+``` javascript
+ let frutas = ["Banana", "Naranja", "Limon", "Manzana", "Mango"];
+ let citricos = frutas.slice(1, 3);
+ console.log(citricos);
+ // citricos contiene [ 'Naranja', 'Limon' ]
+
+
+
