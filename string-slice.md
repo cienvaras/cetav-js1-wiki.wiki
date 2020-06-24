@@ -20,7 +20,7 @@ console.log(musculinos);
 array.slice(inicio, fin);
 ```
 ### Parámetros
-#### inicio_cadena
+#### inicio
 
 La cadena comienza desde  cero en el cual, empieza la extracción.  Si es negativo, se trata como **longCadena** + **inicio** donde **longCadena** es la longitud de la cadena (por ejemplo, si **inicio** es **-3** se trata como **longCadena - 3**)
 
@@ -28,7 +28,9 @@ La cadena comienza desde  cero en el cual, empieza la extracción.  Si es negati
  let frutas = ["Banana", "Naranja", "Limon", "Manzana", "Mango"];
  let citricos = frutas.slice(1, 3);
  console.log(citricos);
- // citricos contiene [ 'Naranja', 'Limon' ]
+ // cítricos contiene [ 'Naranja', 'Limon' ]
+```
+
 
 
 
