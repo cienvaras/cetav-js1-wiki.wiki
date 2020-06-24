@@ -64,7 +64,8 @@ El siguiente ejemplo usa **substring** para mostrar caracteres de la cadena "Moz
 El siguiente ejemplo reemplaza una subcadena dentro de una cadena. Reemplazará tanto caracteres individuales como subcadenas. La llamada de la función al final del ejemplo cambia la cadena "**Bravo Nuevo Mundo**" por "** Bravo Nueva Web**".
 
 
-```function reemplazarCadena(cadenaVieja, cadenaNueva, cadenaCompleta) {
+```
+function reemplazarCadena(cadenaVieja, cadenaNueva, cadenaCompleta) {
 // Reemplaza cadenaVieja por cadenaNueva en cadenaCompleta
 
    for (var i = 0; i < cadenaCompleta.length; i++) {
