@@ -2,11 +2,11 @@
 
 Integrante: Kendoll Castro
 
-**## Definición:**
+## Definición:
 
 El **substring()** método devuelve un subconjunto de un objeto String.
 
-**## Sintaxis**
+## Sintaxis
 
 **cadena.substring(indiceA[, indiceB'])**
 
