@@ -40,7 +40,7 @@ La cadena comienza desde  cero en el cual, empieza la extracción.  Si es negati
  console.log(jugo);
  // jugo contiene [ 'Banana', 'Naranja' ]
 ```
-
+[Demostración Ejemplo 3 Slice](https://repl.it/@MariaConejoL/Ejemplo-3-Slice#index.js)
 
 
 
