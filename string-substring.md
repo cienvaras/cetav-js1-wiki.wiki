@@ -1,4 +1,4 @@
-**# substring()**
+# substring()
 
 Integrante: Kendoll Castro
 
