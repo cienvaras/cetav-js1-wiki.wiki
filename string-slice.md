@@ -20,9 +20,13 @@ console.log(musculinos);
 array.slice(inicio, fin);
 ```
 ### Parámetros
-#### inicio
+#### Inicio
 
-La cadena comienza desde  cero en el cual, empieza la extracción.  Si es negativo, se trata como **longCadena** + **inicio** donde **longCadena** es la longitud de la cadena (por ejemplo, si **inicio** es **-3** se trata como **longCadena - 3**)
+La cadena comienza desde  cero en el cual, empieza la extracción.  Si es negativo, se trata como **longCadena** + **inicio** donde **longCadena** es la longitud de la cadena (por ejemplo, si **inicio** es **-3** se trata como **longCadena - 3**).
+
+#### Fin
+
+El índice basado en cero en el que termina la extracción. Si se omite, slice extrae hasta el final de la cadena.  Si es negativo, se trata como **longCadena** + **fin** donde **longCadena** es la longitud de la cadena (por ejemplo, si **fin** es **-3** se trata como **longCadena - 3**).
 
 ``` javascript
  // Ejemplo 2 slice()
@@ -42,7 +46,15 @@ La cadena comienza desde  cero en el cual, empieza la extracción.  Si es negati
 ```
 [Demostración Ejemplo 3 Slice](https://repl.it/@MariaConejoL/Ejemplo-3-Slice#index.js)
 
+## Valor retornado
 
+Una nueva cadena que contiene la sección de la cadena.
 
+## Descripción
 
+* **slice()** extrae el texto de una cadena y devuelve una nueva cadena. Los cambios en el texto de una cadena no afectan a la otra cadena.
+
+* **slice()** extrae hasta, pero sin incluir **fin**. **string.slice(1,4)** extrae del segundo carácter hasta el cuarto carácter (caracteres con índice 1, 2 y 3).
+
+* Si se usa un índice negativo, **fin** indica el punto desde el final de la **cadena.string.slice(2, -1)** extrae desde tercer carácter hasta el último carácter de la cadena.
 
