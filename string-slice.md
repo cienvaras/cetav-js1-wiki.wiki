@@ -13,7 +13,7 @@ let masculinos = nombres.slice(1, 3);
 console.log(musculinos);
 // masculinos contiene ['Pedro','Miguel']
 ```
-[Ejemplo 1 Slice](https://repl.it/@MariaConejoL/Ejemplo-1-Slice)
+[ Demostración Ejemplo 1 Slice](https://repl.it/@MariaConejoL/Ejemplo-1-Slice)
 
 ## Sintaxis
 ``` javascript
