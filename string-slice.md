@@ -36,6 +36,13 @@ La cadena comienza desde  cero en el cual, empieza la extracción.  Si es negati
 ``` javascript
  // Ejemplo 3 slice()
  let frutas = ["Banana", "Naranja", "Limon", "Manzana", "Mango"];
- let jugo = fruits.slice(-5, -3);
+ let jugo = frutas.slice(-5, -3);
+ console.log(jugo);
+ // jugo contiene [ 'Banana', 'Naranja' ]
+```
+
+
+
+
 
 
