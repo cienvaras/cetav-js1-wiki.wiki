@@ -11,7 +11,7 @@ El **substring()** método devuelve un subconjunto de un objeto String.
 **cadena.substring(indiceA[, indiceB'])**
 
 **indiceA**
-Un entero entre 0 y la longitud de la cadena menos 1.
+* Un entero entre 0 y la longitud de la cadena menos 1.
 
 **indiceB**
-(opcional) Un entero entre 0 y la longitud de la cadena.
+* (opcional) Un entero entre 0 y la longitud de la cadena.
