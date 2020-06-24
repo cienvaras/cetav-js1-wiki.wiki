@@ -58,3 +58,21 @@ El siguiente ejemplo usa **substring** para mostrar caracteres de la cadena "Moz
 `print(cualquierCadena.substring(0,7));`
 
 `print(cualquierCadena.substring(0,10));`
+
+## Ejemplo: Reemplazar una subcadena dentro de una cadena
+
+El siguiente ejemplo reemplaza una subcadena dentro de una cadena. Reemplazará tanto caracteres individuales como subcadenas. La llamada de la función al final del ejemplo cambia la cadena "**Bravo Nuevo Mundo**" por "** Bravo Nueva Web**".
+
+
+`function reemplazarCadena(cadenaVieja, cadenaNueva, cadenaCompleta) {
+// Reemplaza cadenaVieja por cadenaNueva en cadenaCompleta
+
+   for (var i = 0; i < cadenaCompleta.length; i++) {
+      if (cadenaCompleta.substring(i, i + cadenaVieja.length) == cadenaVieja) {
+         cadenaCompleta= cadenaCompleta.substring(0, i) + cadenaNueva + cadenaCompleta.substring(i + cadenaVieja.length, cadenaCompleta.length);
+      }
+   }
+   return cadenaCompleta;
+}
+
+reemplazarCadena("Mundo", "Web", "Bravo Nuevo Mundo");`
