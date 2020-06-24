@@ -48,6 +48,9 @@ print(cualquierCadena.substring(0,7));
 print(cualquierCadena.substring(0,10));
 ```
 
+[Código en w3school:](https://www.w3schools.com/jsref/tryit.asp?filename=tryjsref_substring)jemplo en código en Repi.it:
+
+
 ## Ejemplo: Reemplazar una subcadena dentro de una cadena
 
 El siguiente ejemplo reemplaza una subcadena dentro de una cadena. Reemplazará tanto caracteres individuales como subcadenas. La llamada de la función al final del ejemplo cambia la cadena "**Bravo Nuevo Mundo**" por "** Bravo Nueva Web**".
