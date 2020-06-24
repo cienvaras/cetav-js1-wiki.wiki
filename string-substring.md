@@ -26,7 +26,7 @@ El **substring()** método devuelve un subconjunto de un objeto String.
 ## Ejemplos
 El siguiente ejemplo usa **substring** para mostrar caracteres de la cadena "Mozilla":
 ``// asume una función print ya definida
-var cualquierCadena = "Mozilla";
+``var cualquierCadena = "Mozilla";``
 
 // Muestra "Moz"
 print(cualquierCadena.substring(0,3));
