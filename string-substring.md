@@ -28,7 +28,9 @@ El siguiente ejemplo usa **substring** para mostrar caracteres de la cadena "Moz
 
 
 // asume una función print ya definida
-``var cualquierCadena = "Mozilla";
+``
+var cualquierCadena = "Mozilla";
+``
 
 // Muestra "Moz"
 ``print(cualquierCadena.substring(0,3));
