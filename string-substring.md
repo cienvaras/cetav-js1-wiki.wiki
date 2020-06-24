@@ -22,3 +22,24 @@ El **substring()** método devuelve un subconjunto de un objeto String.
 * Si se omite el **indiceB**, **substring** extrae caracteres hasta el final de la cadena.
 * Si el argumento es menor que 0 o es **NaN**, se trata como si fuese 0.
 * Si el argumento es mayor que **nombreCadena.length**, se trata como si fuese * nombreCadena.length.
+
+## Ejemplos
+El siguiente ejemplo usa **substring** para mostrar caracteres de la cadena "Mozilla":
+``// asume una función print ya definida
+var cualquierCadena = "Mozilla";
+
+// Muestra "Moz"
+print(cualquierCadena.substring(0,3));
+print(cualquierCadena.substring(3,0));
+
+// Muestra "lla"
+print(cualquierCadena.substring(4,7));
+print(cualquierCadena.substring(7,4));
+
+// Muestra "Mozill"
+print(cualquierCadena.substring(0,6));
+print(cualquierCadena.substring(6,0));
+
+// Muestra "Mozilla"
+print(cualquierCadena.substring(0,7));
+print(cualquierCadena.substring(0,10));``
