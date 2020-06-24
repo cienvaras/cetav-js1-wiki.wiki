@@ -48,6 +48,7 @@ print(cualquierCadena.substring(0,7));
 print(cualquierCadena.substring(0,10));
 ```
 
+Ejemplo en código en Repi.it:
 [Código en w3school:](https://www.w3schools.com/jsref/tryit.asp?filename=tryjsref_substring)jemplo en código en Repi.it:
 
 
