@@ -51,5 +51,3 @@ En este ejemplo, la longitud del string resultante debe ser 5, por lo tanto, el 
 
 
 ***
-
-Créditos a https://www.javascripttutorial.net/
