@@ -11,9 +11,9 @@ El método slice () extrae una sección de una cadena y la devuelve como una nue
 let nombres = ['Rita', 'Pedro', 'Miguel', 'Ana', 'Vanesa'];
 let masculinos = nombres.slice(1, 3);
 console.log(musculinos);
-// masculinos contiene ['Pedro','Miguel']
+// salida esperada: ['Pedro','Miguel']
 ```
-[Demostración Ejemplo 1 Slice](https://repl.it/@MariaConejoL/Ejemplo-1-Slice)
+[Demostración Ejemplo 1 Slice](https://repl.it/@MariaConejoL/Ejemplo-1-Slice#index.js)
 
 ## Sintaxis
 ``` javascript
@@ -33,16 +33,16 @@ El índice basado en cero en el que termina la extracción. Si se omite, slice e
  let frutas = ["Banana", "Naranja", "Limon", "Manzana", "Mango"];
  let citricos = frutas.slice(1, 3);
  console.log(citricos);
- // cítricos contiene [ 'Naranja', 'Limon' ]
+ // salida esperada: [ 'Naranja', 'Limon' ]
 ```
-[Demostración Ejemplo 2 Slice](https://repl.it/@MariaConejoL/Ejemplo-2-Slice)
+[Demostración Ejemplo 2 Slice](https://repl.it/@MariaConejoL/Ejemplo-2-Slice#index.js)
 
 ``` javascript
  // Ejemplo 3 slice()
  let frutas = ["Banana", "Naranja", "Limon", "Manzana", "Mango"];
  let jugo = frutas.slice(-5, -3);
  console.log(jugo);
- // jugo contiene [ 'Banana', 'Naranja' ]
+ // salida esperada: [ 'Banana', 'Naranja' ]
 ```
 [Demostración Ejemplo 3 Slice](https://repl.it/@MariaConejoL/Ejemplo-3-Slice#index.js)
 
@@ -61,29 +61,37 @@ Una nueva cadena que contiene la sección de la cadena.
 ## Ejemplos
 
 ```javascript
-// Ejemplo 5 Slice
-const str = 'El rápido zorro marrón salta sobre el perro perezoso.';
+ // Ejemplo 4 Slice
+ const str = 'El rápido zorro marrón salta sobre el perro perezoso.';
 
-console.log(str.slice(29));
-// salida esperada : "sobre el perro perezoso."
+ console.log(str.slice(29));
+ // salida esperada : "sobre el perro perezoso."
 
-console.log(str.slice(3, 22));
-// salida esperada: "rápido zorro marron"
+ console.log(str.slice(3, 22));
+ // salida esperada: "rápido zorro marron"
 
-console.log(str.slice(-15,-9));
-// salida esperada: "perro."
+ console.log(str.slice(-15,-9));
+ // salida esperada: "perro."
 
-console.log(str.slice(-9, -1));
-// salida esperada: "perezoso"
+ console.log(str.slice(-9, -1));
+ // salida esperada: "perezoso"
 ```
 [Demostración Ejemplo 4 Slice](https://repl.it/@MariaConejoL/Ejemplo-4-Slice#index.js)
 
 ```javascript
-let x = ["a", "b", "c"];
-let y = x.slice(1, 2);
-console.log(x);
-// salida esperada: [ 'a', 'b', 'c' ]
-console.log(y);
-// salida esperada:  ['b']
+ // Ejemplo 5 slice
+ let x = ["a", "b", "c"];
+ let y = x.slice(1, 2);
+ console.log(x);
+ // salida esperada: [ 'a', 'b', 'c' ]
+ console.log(y);
+ // salida esperada:  ['b']
 ```
-[Demostracón Ejemplo 5 Slice](https://repl.it/@MariaConejoL/Ejemplo-5-Slice)
+[Demostracón Ejemplo 5 Slice](https://repl.it/@MariaConejoL/Ejemplo-5-Slice#index.js)
+
+```javascript
+let meses = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Juli', 'Ago', 'Sep', 'Oct', 'Nov', 'Dec'];
+let cuatrimestre = meses.slice(4, 8);
+console.log(cuatrimestre);
+```
+[Demostración Ejemplo 6 Slice](https://repl.it/@MariaConejoL/Ejemplo-6-Slice#index.js)
