@@ -60,7 +60,7 @@ Una nueva cadena que contiene la sección de la cadena.
 
 ## Ejemplos
 
-``javascript
+```javascript
 // Ejemplo 5 Slice
 const str = 'El rápido zorro marrón salta sobre el perro perezoso.';
 
@@ -75,15 +75,15 @@ console.log(str.slice(-15,-9));
 
 console.log(str.slice(-9, -1));
 // salida esperada: "perezoso"
-``
+```
 [Demostración Ejemplo 4 Slice](https://repl.it/@MariaConejoL/Ejemplo-4-Slice#index.js)
 
-``javascript
+```javascript
 let x = ["a", "b", "c"];
 let y = x.slice(1, 2);
 console.log(x);
 // salida esperada: [ 'a', 'b', 'c' ]
 console.log(y);
 // salida esperada:  ['b']
-``
+```
 [Demostracón Ejemplo 5 Slice](https://repl.it/@MariaConejoL/Ejemplo-5-Slice)
