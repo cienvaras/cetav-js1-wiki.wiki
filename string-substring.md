@@ -68,11 +68,8 @@ function reemplazarCadena(cadenaVieja, cadenaNueva, cadenaCompleta) {
    return cadenaCompleta;
 }
 
-reemplazarCadena("Mundo", "Web", "Bravo Nuevo Mundo");```
-
-
-
-
+reemplazarCadena("Mundo", "Web", "Bravo Nuevo Mundo");
+```
 
 
 ## Referencias
