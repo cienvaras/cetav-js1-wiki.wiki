@@ -61,7 +61,7 @@ Una nueva cadena que contiene la sección de la cadena.
 ## Ejemplos
 
 ```javascript
- // Ejemplo 4 Slice
+ // Ejemplo 4 slice()
  const str = 'El rápido zorro marrón salta sobre el perro perezoso.';
 
  console.log(str.slice(29));
@@ -79,7 +79,7 @@ Una nueva cadena que contiene la sección de la cadena.
 [Demostración Ejemplo 4 Slice](https://repl.it/@MariaConejoL/Ejemplo-4-Slice#index.js)
 
 ```javascript
- // Ejemplo 5 slice
+ // Ejemplo 5 slice()
  let x = ["a", "b", "c"];
  let y = x.slice(1, 2);
  console.log(x);
@@ -90,8 +90,24 @@ Una nueva cadena que contiene la sección de la cadena.
 [Demostracón Ejemplo 5 Slice](https://repl.it/@MariaConejoL/Ejemplo-5-Slice#index.js)
 
 ```javascript
-let meses = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Juli', 'Ago', 'Sep', 'Oct', 'Nov', 'Dec'];
-let cuatrimestre = meses.slice(4, 8);
-console.log(cuatrimestre);
+ // Ejemplo 6 slice()
+ let meses = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Juli', 'Ago', 'Sep', 'Oct', 'Nov', 'Dec'];
+ let cuatrimestre = meses.slice(4, 8);
+ console.log(cuatrimestre);
 ```
 [Demostración Ejemplo 6 Slice](https://repl.it/@MariaConejoL/Ejemplo-6-Slice#index.js)
+
+## Compatibilidad con navegadores
+### Navegadores web
+* Chrome: 1
+* Edge: 12
+* Firefox: 1
+* Opera: 4
+* Safari: 1
+### Navegadores móviles
+* Android webview: 1
+* Chrome para Android: 18
+* Firefox para Android: 4
+* Opera para Android: 10.1
+* Safari para ios: 1
+* Samsung internet: 1.0
