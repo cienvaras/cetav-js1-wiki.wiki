@@ -73,5 +73,5 @@ reemplazarCadena("Mundo", "Web", "Bravo Nuevo Mundo");```
 
 ## Referencias
 
-* [developer.mozilla.org](developer.mozilla.org)
-* [W3shools.com](W3shools.com)
+[developer.mozilla.org](developer.mozilla.org)
+[W3shools.com](W3shools.com)
