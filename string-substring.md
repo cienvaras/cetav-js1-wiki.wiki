@@ -29,23 +29,23 @@ El siguiente ejemplo usa **substring** para mostrar caracteres de la cadena "Moz
 
 ```
 // asume una función print ya definida
-var cualquierCadena = "Mozilla";
+let cualquierCadena = "Mozilla";
 
 // Muestra "Moz"
-print(cualquierCadena.substring(0,3));
-print(cualquierCadena.substring(3,0));
+let(cualquierCadena.substring(0,3));
+let(cualquierCadena.substring(3,0));
 
 // Muestra "lla"
-print(cualquierCadena.substring(4,7));
-print(cualquierCadena.substring(7,4));
+let(cualquierCadena.substring(4,7));
+let(cualquierCadena.substring(7,4));
 
 // Muestra "Mozill"
-print(cualquierCadena.substring(0,6));
-print(cualquierCadena.substring(6,0));
+let(cualquierCadena.substring(0,6));
+let(cualquierCadena.substring(6,0));
 
 // Muestra "Mozilla"
-print(cualquierCadena.substring(0,7));
-print(cualquierCadena.substring(0,10));
+let(cualquierCadena.substring(0,7));
+let(cualquierCadena.substring(0,10));
 ```
 
 Ejemplo: [w3school/ejemplo](https://www.w3schools.com/jsref/tryit.asp?filename=tryjsref_substring)
@@ -60,7 +60,7 @@ El siguiente ejemplo reemplaza una subcadena dentro de una cadena. Reemplazará 
 function reemplazarCadena(cadenaVieja, cadenaNueva, cadenaCompleta) {
 // Reemplaza cadenaVieja por cadenaNueva en cadenaCompleta
 
-   for (var i = 0; i < cadenaCompleta.length; i++) {
+   for (let i = 0; i < cadenaCompleta.length; i++) {
       if (cadenaCompleta.substring(i, i + cadenaVieja.length) == cadenaVieja) {
          cadenaCompleta= cadenaCompleta.substring(0, i) + cadenaNueva + cadenaCompleta.substring(i + cadenaVieja.length, cadenaCompleta.length);
       }
