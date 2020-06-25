@@ -50,6 +50,8 @@ let(cualquierCadena.substring(0,10));
 
 Ejemplo: [w3school/ejemplo](https://www.w3schools.com/jsref/tryit.asp?filename=tryjsref_substring)
 
+[https://repl.it/repls/ConfusedWiltedMethod#index.html](https://repl.it/repls/ConfusedWiltedMethod#index.html)
+
 
 ## Ejemplo: Reemplazar una subcadena dentro de una cadena
 
