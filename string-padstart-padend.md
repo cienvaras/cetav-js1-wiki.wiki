@@ -31,7 +31,7 @@ El siguiente ejemplo rellena un string por espacios porque no declaramos el **pa
 # **String.prototype.padEnd()**
 
 
-Similar al método **padStart()**, el método **padEnd()** rellena un string de cierta longitud con string. Sin embargo, el método **padEnd()** rellena desde el final de la cadena. A continuación se muestra la sintaxis del método **padEnd():**
+Similar al método **padStart()**, el método **padEnd()** rellena un string de cierta longitud con string. Sin embargo, el método **padEnd()** rellena el final del string. A continuación se muestra la sintaxis del método **padEnd():**
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/Lp0ytvh/Screenshot-4.png" alt="Screenshot-4" border="0"></a>
 
