@@ -17,20 +17,19 @@ no coincide con cualquiera de las otras instancias case valorN.
 
 ### **Descripción**
 Si ocurre una coincidencia, el programa ejecuta las declaraciones asociadas
-correspondientes. Si la expresión coincide con múltiples entradas, la primera será la
+correspondientes. Si la expresión coincide con **múltiples entradas**, la primera será la
 seleccionada, incluso si las mayúsculas son tenidas en cuenta.
-El programa primero busca la primer instancia case cuya expresión se evalúa con el
+El programa primero busca la primer instancia **case** cuya expresión se evalúa con el
 mismo valor de la expresión de entrada (usando comparación estricta, ===) y luego
-transfiere el control a esa cláusula, ejecutando las declaraciones asociadas. Si no se
-encuentra una cláusula de case coincidente, el programa busca la cláusula default
+transfiere el control a esa cláusula. Si no se
+encuentra una cláusula de **case**, el programa busca la cláusula **default**
 opcional, y si se encuentra, transfiere el control a esa instancia, ejecutando las
 declaraciones asociadas. Si no se encuentra una instancia default el programa
 continúa la ejecución en la instrucción siguiente al final del switch. Por convención,
-la instancia default es la última cláusula, pero no tiene que ser así.
+la instancia **default** es la última cláusula, **pero no tiene que ser así**.
 
-La declaración break es opcional y está asociada con cada etiqueta de case y
-asegura que el programa salga del switch una vez que se ejecute la instrucción
-coincidente y continúe la ejecución en la instrucción siguiente. Si se omite el break
+La declaración **break** es opcional y está asociada con cada etiqueta de **case** y
+asegura que el programa **salga del switch** una vez que se ejecute la instrucción. Si se omite el break
 el programa continúa la ejecución en la siguiente instrucción en la declaración de
 switch .
 
