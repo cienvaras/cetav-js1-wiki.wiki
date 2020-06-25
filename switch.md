@@ -42,24 +42,42 @@ encuentra un break, el programa sale del condicional switch y ejecuta la declara
 que lo procede. Si se omite el break, el case "Cereza" también es ejecutado.
 
 `switch (expr) {`
-    `case 'Naranja':`
-    `console.log('El kilogramo de Naranjas cuesta .59.');`
-    `break;`
-    `case 'Manzana':`
-    `console.log('El kilogramo de Manzanas cuesta .32.');`
-    `break;`
-    `case 'Banana':`
-    `console.log('El kilogramo de Bananas cuesta .48.');`
-    `break;`
-    `case 'Cereza':`
-    `console.log('El kilogramo de Cerezas cuesta .00.');`
-    `break;`
-    `case 'Mango':`
-    `case 'Papaya':`
-    `console.log('El kilogramo de Mangos y Papayas cuesta .79.');`
-    `break;`
-    `default:`
-    `console.log('Lo lamentamos, por el momento no disponemos de ' + expr + '.');`
+    `case 'Naranja':
+`
+    `console.log('El kilogramo de Naranjas cuesta .59.');
+`
+    `break;
+`
+    `case 'Manzana':
+`
+    `console.log('El kilogramo de Manzanas cuesta .32.');
+`
+    `break;
+`
+    `case 'Banana':
+`
+    `console.log('El kilogramo de Bananas cuesta .48.');
+`
+    `break;
+`
+    `case 'Cereza':
+`
+    `console.log('El kilogramo de Cerezas cuesta .00.');
+`
+    `break;
+`
+    `case 'Mango':
+`
+    `case 'Papaya':
+`
+    `console.log('El kilogramo de Mangos y Papayas cuesta .79.');
+`
+    `break;
+`
+    `default:
+`
+    `console.log('Lo lamentamos, por el momento no disponemos de ' + expr + '.');
+`
     `}`
 
 
