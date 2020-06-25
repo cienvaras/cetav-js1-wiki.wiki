@@ -87,7 +87,7 @@ Una nueva cadena que contiene la sección de la cadena.
  console.log(y);
  // salida esperada:  ['b']
 ```
-[Demostracón Ejemplo 5 Slice](https://repl.it/@MariaConejoL/Ejemplo-5-Slice#index.js)
+[Demostración Ejemplo 5 Slice](https://repl.it/@MariaConejoL/Ejemplo-5-Slice#index.js)
 
 ```javascript
  // Ejemplo 6 slice()
