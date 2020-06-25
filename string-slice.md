@@ -94,6 +94,7 @@ Una nueva cadena que contiene la sección de la cadena.
  let meses = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Juli', 'Ago', 'Sep', 'Oct', 'Nov', 'Dec'];
  let cuatrimestre = meses.slice(4, 8);
  console.log(cuatrimestre);
+ // salida esperada: [ 'May', 'Jun', 'Juli', 'Ago' ]
 ```
 [Demostración Ejemplo 6 Slice](https://repl.it/@MariaConejoL/Ejemplo-6-Slice#index.js)
 
@@ -111,3 +112,10 @@ Una nueva cadena que contiene la sección de la cadena.
 * Opera para Android: 10.1
 * Safari para ios: 1
 * Samsung internet: 1.0
+
+## Referencias
+* [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/slice)
+* [W3shools.com](https://www.w3schools.com/jsref/jsref_slice_array.asp)
+* [Appdividend.com](https://appdividend.com/2018/12/18/javascript-array-slice-example-tutorial/)
+* [Programacionnerd.blog](http://programacionnerd.blogspot.com/2019/01/como-funciona-slice-y-splice-en.html)
+
