@@ -34,7 +34,7 @@ coincidente y continúe la ejecución en la instrucción siguiente. Si se omite 
 el programa continúa la ejecución en la siguiente instrucción en la declaración de
 switch .
 
-### **Ejemplo 1**
+### **Ejemplo **
 
 En el siguiente ejemplo, si expresión se resuelve a "Banana", el algoritmo compara
 el valor con el case "Banana" y ejecuta la declaración asociada. Cuando se
