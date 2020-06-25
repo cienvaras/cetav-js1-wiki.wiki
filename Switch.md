@@ -41,7 +41,8 @@ el valor con el case "Banana" y ejecuta la declaración asociada. Cuando se
 encuentra un break, el programa sale del condicional switch y ejecuta la declaración
 que lo procede. Si se omite el break, el case "Cereza" también es ejecutado.
 
-```switch (expr) {
+```javascript
+switch (expr) {
     case 'Naranja':
     console.log('El kilogramo de Naranjas cuesta $0.59.');
     break;
