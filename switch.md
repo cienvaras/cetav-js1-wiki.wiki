@@ -1,11 +1,10 @@
-## **Funciones:**
+### **Funciones:**
 
-* ● Se utiliza para hacer diferentes acciones basadas en diferentes condiciones.
-* ● La condición se evalúa una única vez.
-* ● Si hay alguna coincidencia con alguna coincidencia con algún valor se
-* ejecuta el bloque de código correspondiente.
+*  Se utiliza para hacer diferentes acciones basadas en diferentes condiciones.
+*  La condición se evalúa una única vez.
+*  Si hay alguna coincidencia con alguna coincidencia con algún valor se ejecuta el bloque de código correspondiente.
 
-## **Expresión**
+### **Expresión**
 Es una expresión que es comparada con el valor de cada instancia case.
 case valorN
 Una instancia case valorN es usada para ser comparada con la expresión. Si la
@@ -16,7 +15,7 @@ default
 Una instancia default, cuando es declarada, es ejecutada si el valor de la expresión
 no coincide con cualquiera de las otras instancias case valorN.
 
-## **Descripción**
+### **Descripción**
 Si ocurre una coincidencia, el programa ejecuta las declaraciones asociadas
 correspondientes. Si la expresión coincide con múltiples entradas, la primera será la
 seleccionada, incluso si las mayúsculas son tenidas en cuenta.
@@ -42,7 +41,7 @@ el valor con el case "Banana" y ejecuta la declaración asociada. Cuando se
 encuentra un break, el programa sale del condicional switch y ejecuta la declaración
 que lo procede. Si se omite el break, el case "Cereza" también es ejecutado.
 
-`switch (expr) {
+switch (expr) {
     case 'Naranja':
     console.log('El kilogramo de Naranjas cuesta $0.59.');
     break;
@@ -61,7 +60,7 @@ que lo procede. Si se omite el break, el case "Cereza" también es ejecutado.
     break;
     default:
     console.log('Lo lamentamos, por el momento no disponemos de ' + expr + '.');
-    }`
+    }
 
 
 
