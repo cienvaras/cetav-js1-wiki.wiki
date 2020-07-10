@@ -10,7 +10,7 @@ El método slice () extrae una sección de una cadena y la devuelve como una nue
 // Ejemplo 1 slice()
 let nombres = ['Rita', 'Pedro', 'Miguel', 'Ana', 'Vanesa'];
 let masculinos = nombres.slice(1, 3);
-console.log(musculinos);
+console.log(masculinos);
 // salida esperada: ['Pedro','Miguel']
 ```
 [Demostración Ejemplo 1 Slice](https://repl.it/@MariaConejoL/Ejemplo-1-Slice#index.js)
